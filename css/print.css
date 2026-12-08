@@ -1,0 +1,80 @@
+
+/* =========================================
+   EVERYDAY CYBER SAFETY
+   Home Page Print Stylesheet
+   Produced: December 7, 2026
+   ========================================= */
+
+@media print {
+
+    /* Set a clean print layout */
+    body {
+        background: #ffffff;
+        color: #000000;
+        font-family: Arial, sans-serif;
+        font-size: 12pt;
+        line-height: 1.5;
+    }
+
+    /* Remove navigation and footer from printed page */
+    .main-nav,
+    .site-footer {
+        display: none;
+    }
+
+    /* Remove unnecessary spacing and decoration */
+    .site-header,
+    .welcome-section,
+    .importance-section,
+    .topic-card {
+        background: #ffffff;
+        color: #000000;
+        box-shadow: none;
+        border: none;
+    }
+
+    .site-header {
+        padding: 15px 0;
+        text-align: left;
+    }
+
+    .site-header h1,
+    h2,
+    h3 {
+        color: #000000;
+    }
+
+    main {
+        padding: 0;
+    }
+
+    .container {
+        width: 100%;
+        max-width: none;
+    }
+
+    .topic-container {
+        display: block;
+    }
+
+    .topic-card {
+        padding: 10px 0;
+        page-break-inside: avoid;
+    }
+
+    /* Display readable link destinations */
+    a {
+        color: #000000;
+        text-decoration: underline;
+    }
+
+    a::after {
+        content: " (" attr(href) ")";
+        font-size: 9pt;
+    }
+
+    /* Avoid printing unnecessary interactive effects */
+    .topic-card:hover {
+        transform: none;
+    }
+}
